@@ -13,7 +13,7 @@ setup(
     install_requires=[
         'docopt==0.6.2',
         'ebooklib==0.21',
-        'lxml==6.2.0',
+        'lxml==6.2.1',
         'requests==2.34.2',
     ],
     extras_require={
