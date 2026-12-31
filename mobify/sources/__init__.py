@@ -12,6 +12,7 @@ from .medium import MediumSource
 from .misc import MiscSource
 from .local_fo import LocalFoSource
 from .oreilly import OReillySource
+from .python_docs import PythonDocsSource
 from .readthedocs import ReadTheDocsBookSource
 from .rust import RustBookSource
 from .trap_fo import TrapFoMainSource

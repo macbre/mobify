@@ -55,6 +55,7 @@ DEBUG=1 mobify ...
 ## Supported sources
 
 * Blogspot
+* docs.python.org (one chapter per URL)
 * dzieje.pl
 * histmag.org
 * medium.com
